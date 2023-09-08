@@ -1,3 +1,7 @@
+### **Installing the modpack**
+The following steps will show you how to download the modpack (via CurseForge).
+***
+
 **1)** Open CurseForge on your PC 
 
 **2)** Navigate to the search bar in the Minecraft tab and search for "MMG" **OR** open the following link: https://www.curseforge.com/minecraft/modpacks/mmg-modpack
